@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>🔐 Password Strength Analyzer</title>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="background-shape background-shape-one"></div>
+    <div class="background-shape background-shape-two"></div>
+
+    <div class="background-icon background-icon-one">
+      <i class="fa-solid fa-plus"></i>
+    </div>
+
+    <div class="background-icon background-icon-two">
+      <i class="fa-solid fa-plus"></i>
+    </div>
+
+    <div class="background-icon background-icon-three">
+      <i class="fa-regular fa-circle"></i>
+    </div>
+
+    <div class="background-icon background-icon-four">
+      <i class="fa-regular fa-star"></i>
+    </div>
+
+    <div class="container">
+      <header>
+        <div class="header-title-div">
+          <div class="header-icon-div">
+            <i id="header-icon" class="fa-solid fa-shield-halved"></i>
+            <i class="fa-solid fa-lock header-lock-icon"></i>
+          </div>
+
+          <h1>Password Strength</h1>
+          <h1 class="yellow">Analyzer</h1>
+        </div>
+
+        <div class="header-description-div">
+          <p>Create a strong password and keep your account safe</p>
+        </div>
+      </header>
+
+      <main>
+        <div class="manage-password-box">
+          <section class="section section-one">
+            <div class="input-box">
+              <label for="password-input">Enter Password</label>
+
+              <div class="password-input-div">
+                <input
+                  id="password-input"
+                  type="password"
+                  placeholder="Enter your password"
+                  autocomplete="off"
+                  maxlength="65"
+                />
+
+                <button class="show-password-btn" type="button">
+                  <i class="fa-regular fa-eye"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="check-btn-div">
+              <button type="button" id="check-btn">
+                <i class="fa-solid fa-shield-halved"></i>
+                Check
+              </button>
+            </div>
+          </section>
+
+          <hr class="hr-tags" />
+
+          <section class="section section-two">
+            <div class="title-div">
+              <p>Password Strength</p>
+
+              <button type="button" class="strength-status">
+                Very Strong
+                <i class="fa-solid fa-rocket"></i>
+              </button>
+            </div>
+
+            <div class="strength-container">
+              <div class="strength-bar">
+                <div class="strength-fill"></div>
+                <div class="strength-indicator"></div>
+              </div>
+
+              <div class="strength-labels">
+                <span>Weak</span>
+                <span>Medium</span>
+                <span>Strong</span>
+                <span>Very Strong</span>
+              </div>
+            </div>
+
+            <p class="strength-description">
+              Great! Your password is very strong.
+            </p>
+          </section>
+
+          <section class="section section-three">
+            <div class="section-title">
+              <h2>Password Requirements</h2>
+            </div>
+
+            <div class="grid-div">
+              <div class="requirement-box active">
+                <div class="requirement-icon">
+                  <i class="fa-solid fa-check"></i>
+                </div>
+
+                <span>At least 8 characters</span><i class="fa-solid fa-check requirement-check"></i>
+              </div>
+
+              <div class="requirement-box active">
+                <div class="requirement-icon">
+                  <i class="fa-solid fa-check"></i>
+                </div>
+
+                <span>Contains number (0-9)</span>
+
+                <i class="fa-solid fa-check requirement-check"></i>
+              </div>
+
+              <div class="requirement-box active">
+                <div class="requirement-icon">
+                  <i class="fa-solid fa-check"></i>
+                </div>
+
+                <span>Contains uppercase letter (A-Z)</span>
+
+                <i class="fa-solid fa-check requirement-check"></i>
+              </div>
+
+              <div class="requirement-box active">
+                <div class="requirement-icon">
+                  <i class="fa-solid fa-check"></i>
+                </div>
+
+                <span>Contains special character (!@#$%)</span>
+
+                <i class="fa-solid fa-check requirement-check"></i>
+              </div>
+
+              <div class="requirement-box active">
+                <div class="requirement-icon">
+                  <i class="fa-solid fa-check"></i>
+                </div>
+
+                <span>Contains lowercase letter (a-z)</span>
+
+                <i class="fa-solid fa-check requirement-check"></i>
+              </div>
+
+              <div class="requirement-box active">
+                <div class="requirement-icon">
+                  <i class="fa-solid fa-check"></i>
+                </div>
+
+                <span>No common passwords</span>
+
+                <i class="fa-solid fa-check requirement-check"></i>
+              </div>
+            </div>
+          </section>
+
+          <section class="section section-four">
+            <div class="section-title">
+              <h2>Password Generator</h2>
+            </div>
+
+            <div class="generator-div">
+              <div class="generated-password-div">
+                <span id="generated-password">7G!kL@pX9#mQ2%zR</span>
+
+                <button type="button" id="generate-btn">
+                  <i class="fa-solid fa-rotate"></i>
+                </button>
+              </div>
+
+              <button type="button" class="copy-btn" id="copy-btn">
+                <i class="fa-regular fa-copy"></i>
+                Copy
+              </button>
+            </div>
+          </section>
+
+          <div class="tip-div">
+            <i class="fa-regular fa-lightbulb"></i>
+
+            <p>
+              Tip: Use a mix of letters, numbers & symbols to make your
+              password stronger.
+            </p>
+          </div>
+        </div>
+      </main>
+    </div>
+
+
+
+
+    <!-- LOADING -->
+<div class="loader" id="loader">
+  <div class="loader-content">
+
+    <div class="loader-shield">
+      <i class="fa-solid fa-shield-halved"></i>
+      <i class="fa-solid fa-lock loader-lock"></i>
+    </div>
+
+    <!-- Loading text -->
+    <div class="loader-text">
+      <span>P</span>
+      <span>a</span>
+      <span>s</span>
+      <span>s</span>
+      <span>w</span>
+      <span>o</span>
+      <span>r</span>
+      <span>d</span>
+      <span class="loader-space"></span>
+      <span>S</span>
+      <span>t</span>
+      <span>r</span>
+      <span>e</span>
+      <span>n</span>
+      <span>g</span>
+      <span>t</span>
+      <span>h</span>
+    </div>
+
+    <!-- Strength Bar Loading -->
+    <div class="loader-bar-wrapper">
+      <div class="loader-bar">
+        <div class="loader-bar-fill"></div>
+      </div>
+    </div>
+
+    <!-- Loading noghtes -->
+    <div class="loader-dots">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
